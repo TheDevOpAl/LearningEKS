@@ -2,7 +2,7 @@ import { Module } from '@nestjs/common';
 import { createObserveModule } from '@nestjs/observe';
 import { AppController } from './app.controller.js';
 import { AppService } from './app.service.js';
-import { CalculatorService } from './calculator/calculator.service.js';
+import { CalculatorController } from './calculator/calculator.controller.js';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -17,7 +17,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
       serviceId: 'calculator-api',
     }),
   ],
-  controllers: [AppController],
-  providers: [AppService, CalculatorService],
+  controllers: [AppController, CalculatorController],
+  providers: [AppService],
 })
 export class AppModule {}

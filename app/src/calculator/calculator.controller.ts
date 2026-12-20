@@ -1,6 +1,5 @@
-import { Body, Injectable, Post } from '@nestjs/common';
-import { z, infer } from 'zod';
-
+import { Body, Controller, Post } from '@nestjs/common';
+import z from 'zod';
 const CalculatorSchema = z.strictObject({
     a: z.number(),
     b: z.number()
@@ -9,9 +8,8 @@ const CalculatorSchema = z.strictObject({
 const CalculatorSchemaReturnable = z.number()
 type CalculatorSchemaReturnableType = z.infer<typeof CalculatorSchemaReturnable>
 
-@Injectable()
-export class CalculatorService {
-
+@Controller('calculator')
+export class CalculatorController {
     @Post("addition")
     addition(@Body({schema: CalculatorSchema}) {a,b}: { a: number, b: number }): CalculatorSchemaReturnableType {
         return a + b;
