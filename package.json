@@ -4,7 +4,10 @@
   "description": "This application is to help me understand how to deploy a NestJS app to EKS using CDK",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "docker:build": "docker build --platform linux/amd64 -f app/Dockerfile -t calculator-api .",
+    "docker:run": "docker run --rm -p 3000:3000 calculator-api",
+    "docker:dev": "npm run docker:build && npm run docker:run"
   },
   "repository": {
     "type": "git",
