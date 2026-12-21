@@ -1,0 +1,298 @@
+digraph "Diagram" {
+  splines = "ortho";
+  pad = 1;
+  nodesep = 0.6;
+  ranksep = 0.75;
+  fontname = "Sans-Serif";
+  fontsize = 15;
+  dpi = 200;
+  rankdir = "BT";
+  compound = true;
+  fontcolor = "#222222";
+  edge [
+    color = "#D5871488";
+    penwidth = 2;
+    arrowhead = "dot";
+    arrowtail = "dot";
+  ];
+  node [
+    shape = "box";
+    style = "rounded";
+    fixedsize = true;
+    width = 1.7;
+    height = 1.7;
+    labelloc = "c";
+    imagescale = true;
+    fontname = "Sans-Serif";
+    fontsize = 8;
+    margin = 8;
+  ];
+  subgraph "IacStack" {
+    subgraph "cluster-SubGraph.IacStack" {
+      graph [
+        label = "IacStack";
+        labelloc = "b";
+        labeljust = "l";
+        margin = 10;
+        fontsize = 16;
+        penwidth = 2;
+        pencolor = "#888888";
+        style = "filled,rounded";
+        fillcolor = "#e4e4e4";
+      ];
+      "IacStack/MyVpc" [
+        label = " MyVpc";
+        fontsize = 12;
+        image = "C:\Users\Alex\Documents\GitHub\LearningEKS\iac\node_modules\cdk-dia\icons\aws\Service\Arch_Networking-Content\64\Arch_Amazon-Virtual-Private-Cloud_64@5x.png";
+        imagescale = "true";
+        imagepos = "tc";
+        penwidth = 0;
+        shape = "node";
+        fixedsize = "true";
+        labelloc = "b";
+        width = 2;
+        height = 2.266;
+      ];
+      "IacStack/ClusterAdminRole" [
+        label = " ClusterAdminRole";
+        fontsize = 12;
+        image = "C:\Users\Alex\Documents\GitHub\LearningEKS\iac\node_modules\cdk-dia\icons\aws\Service\Arch_Security-Identity-Compliance\64\Arch_AWS-Identity-and-Access-Management_64@5x.png";
+        imagescale = "true";
+        imagepos = "tc";
+        penwidth = 0;
+        shape = "node";
+        fixedsize = "true";
+        labelloc = "b";
+        width = 1.2;
+        height = 1.466;
+      ];
+      "IacStack/KubectlLayer" [
+        label = " KubectlLayer";
+        fontsize = 12;
+        image = "C:\Users\Alex\Documents\GitHub\LearningEKS\iac\node_modules\cdk-dia\icons\aws\Service\Arch_Compute\64\Arch_AWS-Lambda_64@5x.png";
+        imagescale = "true";
+        imagepos = "tc";
+        penwidth = 0;
+        shape = "node";
+        fixedsize = "true";
+        labelloc = "b";
+        width = 2;
+        height = 2.266;
+      ];
+      "IacStack/CalcCluster" [
+        label = " CalcCluster";
+        fontsize = 12;
+      ];
+      "IacStack/@aws-cdk--aws-eks.ClusterResourceProvider.NestedStack/@aws-cdk--aws-eks.ClusterResourceProvider.NestedStackResource" [
+        label = " CloudFormation Stack";
+        fontsize = 12;
+        image = "C:\Users\Alex\Documents\GitHub\LearningEKS\iac\node_modules\cdk-dia\icons\aws\Service\Arch_Management-Governance\64\Arch_AWS-CloudFormation_64@5x.png";
+        imagescale = "true";
+        imagepos = "tc";
+        penwidth = 0;
+        shape = "node";
+        fixedsize = "true";
+        labelloc = "b";
+        width = 1.2;
+        height = 1.466;
+      ];
+      "IacStack/@aws-cdk--aws-eks.KubectlProvider.NestedStack/@aws-cdk--aws-eks.KubectlProvider.NestedStackResource" [
+        label = " CloudFormation Stack";
+        fontsize = 12;
+        image = "C:\Users\Alex\Documents\GitHub\LearningEKS\iac\node_modules\cdk-dia\icons\aws\Service\Arch_Management-Governance\64\Arch_AWS-CloudFormation_64@5x.png";
+        imagescale = "true";
+        imagepos = "tc";
+        penwidth = 0;
+        shape = "node";
+        fixedsize = "true";
+        labelloc = "b";
+        width = 1.2;
+        height = 1.466;
+      ];
+      subgraph "cluster-SubGraph.@aws-cdk--aws-eks.ClusterResourceProvider" {
+        graph [
+          label = "@aws-cdk--aws-eks.ClusterResourceProvider";
+          labelloc = "b";
+          labeljust = "l";
+          margin = 10;
+          fontsize = 16;
+          penwidth = 2;
+          pencolor = "#888888";
+          style = "filled,rounded";
+          fillcolor = "#d6d6d6";
+        ];
+        "IacStack/@aws-cdk--aws-eks.ClusterResourceProvider/NodeProxyAgentLayer" [
+          label = " NodeProxyAgentLayer";
+          fontsize = 12;
+          image = "C:\Users\Alex\Documents\GitHub\LearningEKS\iac\node_modules\cdk-dia\icons\aws\Service\Arch_Compute\64\Arch_AWS-Lambda_64@5x.png";
+          imagescale = "true";
+          imagepos = "tc";
+          penwidth = 0;
+          shape = "node";
+          fixedsize = "true";
+          labelloc = "b";
+          width = 2;
+          height = 2.266;
+        ];
+        "IacStack/@aws-cdk--aws-eks.ClusterResourceProvider/OnEventHandler" [
+          label = " OnEventHandler";
+          fontsize = 12;
+          image = "C:\Users\Alex\Documents\GitHub\LearningEKS\iac\node_modules\cdk-dia\icons\aws\Service\Arch_Compute\64\Arch_AWS-Lambda_64@5x.png";
+          imagescale = "true";
+          imagepos = "tc";
+          penwidth = 0;
+          shape = "node";
+          fixedsize = "true";
+          labelloc = "b";
+          width = 2;
+          height = 2.266;
+        ];
+        "IacStack/@aws-cdk--aws-eks.ClusterResourceProvider/IsCompleteHandler" [
+          label = " IsCompleteHandler";
+          fontsize = 12;
+          image = "C:\Users\Alex\Documents\GitHub\LearningEKS\iac\node_modules\cdk-dia\icons\aws\Service\Arch_Compute\64\Arch_AWS-Lambda_64@5x.png";
+          imagescale = "true";
+          imagepos = "tc";
+          penwidth = 0;
+          shape = "node";
+          fixedsize = "true";
+          labelloc = "b";
+          width = 2;
+          height = 2.266;
+        ];
+        subgraph "cluster-SubGraph.Provider" {
+          graph [
+            label = "Provider";
+            labelloc = "b";
+            labeljust = "l";
+            margin = 10;
+            fontsize = 16;
+            penwidth = 2;
+            pencolor = "#888888";
+            style = "filled,rounded";
+            fillcolor = "#c7c7c7";
+          ];
+          "IacStack/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/framework-onEvent" [
+            label = " framework-onEvent";
+            fontsize = 12;
+            image = "C:\Users\Alex\Documents\GitHub\LearningEKS\iac\node_modules\cdk-dia\icons\aws\Service\Arch_Compute\64\Arch_AWS-Lambda_64@5x.png";
+            imagescale = "true";
+            imagepos = "tc";
+            penwidth = 0;
+            shape = "node";
+            fixedsize = "true";
+            labelloc = "b";
+            width = 2;
+            height = 2.266;
+          ];
+          "IacStack/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/framework-isComplete" [
+            label = " framework-isComplete";
+            fontsize = 12;
+            image = "C:\Users\Alex\Documents\GitHub\LearningEKS\iac\node_modules\cdk-dia\icons\aws\Service\Arch_Compute\64\Arch_AWS-Lambda_64@5x.png";
+            imagescale = "true";
+            imagepos = "tc";
+            penwidth = 0;
+            shape = "node";
+            fixedsize = "true";
+            labelloc = "b";
+            width = 2;
+            height = 2.266;
+          ];
+          "IacStack/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/framework-onTimeout" [
+            label = " framework-onTimeout";
+            fontsize = 12;
+            image = "C:\Users\Alex\Documents\GitHub\LearningEKS\iac\node_modules\cdk-dia\icons\aws\Service\Arch_Compute\64\Arch_AWS-Lambda_64@5x.png";
+            imagescale = "true";
+            imagepos = "tc";
+            penwidth = 0;
+            shape = "node";
+            fixedsize = "true";
+            labelloc = "b";
+            width = 2;
+            height = 2.266;
+          ];
+          "IacStack/@aws-cdk--aws-eks.ClusterResourceProvider/Provider/waiter-state-machine" [
+            label = " waiter-state-machine";
+            fontsize = 12;
+            image = "C:\Users\Alex\Documents\GitHub\LearningEKS\iac\node_modules\cdk-dia\icons\aws\Service\Arch_App-Integration\Arch_64\Arch_AWS-Step-Functions_64@5x.png";
+            imagescale = "true";
+            imagepos = "tc";
+            penwidth = 0;
+            shape = "node";
+            fixedsize = "true";
+            labelloc = "b";
+            width = 1.2;
+            height = 1.466;
+          ];
+        }
+      }
+      subgraph "cluster-SubGraph.@aws-cdk--aws-eks.KubectlProvider" {
+        graph [
+          label = "@aws-cdk--aws-eks.KubectlProvider";
+          labelloc = "b";
+          labeljust = "l";
+          margin = 10;
+          fontsize = 16;
+          penwidth = 2;
+          pencolor = "#888888";
+          style = "filled,rounded";
+          fillcolor = "#d6d6d6";
+        ];
+        "IacStack/@aws-cdk--aws-eks.KubectlProvider/Handler" [
+          label = " Handler";
+          fontsize = 12;
+          image = "C:\Users\Alex\Documents\GitHub\LearningEKS\iac\node_modules\cdk-dia\icons\aws\Service\Arch_Compute\64\Arch_AWS-Lambda_64@5x.png";
+          imagescale = "true";
+          imagepos = "tc";
+          penwidth = 0;
+          shape = "node";
+          fixedsize = "true";
+          labelloc = "b";
+          width = 2;
+          height = 2.266;
+        ];
+        "IacStack/@aws-cdk--aws-eks.KubectlProvider/AwsCliLayer" [
+          label = " AwsCliLayer";
+          fontsize = 12;
+          image = "C:\Users\Alex\Documents\GitHub\LearningEKS\iac\node_modules\cdk-dia\icons\aws\Service\Arch_Compute\64\Arch_AWS-Lambda_64@5x.png";
+          imagescale = "true";
+          imagepos = "tc";
+          penwidth = 0;
+          shape = "node";
+          fixedsize = "true";
+          labelloc = "b";
+          width = 2;
+          height = 2.266;
+        ];
+        "IacStack/@aws-cdk--aws-eks.KubectlProvider/Provider/framework-onEvent" [
+          label = " framework-onEvent";
+          fontsize = 12;
+          image = "C:\Users\Alex\Documents\GitHub\LearningEKS\iac\node_modules\cdk-dia\icons\aws\Service\Arch_Compute\64\Arch_AWS-Lambda_64@5x.png";
+          imagescale = "true";
+          imagepos = "tc";
+          penwidth = 0;
+          shape = "node";
+          fixedsize = "true";
+          labelloc = "b";
+          width = 2;
+          height = 2.266;
+        ];
+      }
+    }
+  }
+  "IacStack/CalcCluster" -> "IacStack/MyVpc" [
+    dir = "both";
+  ];
+  "IacStack/CalcCluster" -> "IacStack/@aws-cdk--aws-eks.ClusterResourceProvider.NestedStack/@aws-cdk--aws-eks.ClusterResourceProvider.NestedStackResource" [
+    dir = "both";
+  ];
+  "IacStack/@aws-cdk--aws-eks.KubectlProvider.NestedStack/@aws-cdk--aws-eks.KubectlProvider.NestedStackResource" -> "IacStack/MyVpc" [
+    dir = "both";
+  ];
+  "IacStack/@aws-cdk--aws-eks.KubectlProvider.NestedStack/@aws-cdk--aws-eks.KubectlProvider.NestedStackResource" -> "IacStack/KubectlLayer" [
+    dir = "both";
+  ];
+  "IacStack/@aws-cdk--aws-eks.KubectlProvider.NestedStack/@aws-cdk--aws-eks.KubectlProvider.NestedStackResource" -> "IacStack/CalcCluster" [
+    dir = "both";
+  ];
+}

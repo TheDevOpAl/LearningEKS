@@ -12,12 +12,14 @@
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30",
     "@types/node": "^24.10.1",
-    "jest": "^30",
     "aws-cdk": "2.1151.0",
+    "cdk-dia": "^0.12.4",
+    "jest": "^30",
     "tsx": "^4.23.0",
     "typescript": "~7.0.2"
   },
   "dependencies": {
+    "@aws-cdk/lambda-layer-kubectl-v35": "^2.2.2",
     "aws-cdk-lib": "^2.279.0",
     "constructs": "^10.5.0"
   }

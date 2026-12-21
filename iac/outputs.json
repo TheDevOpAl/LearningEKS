@@ -1,0 +1,7 @@
+{
+  "IacStack": {
+    "CalcClusterGetTokenCommandD9752333": "aws eks get-token --cluster-name CalcClusterD878F229-a95ca52956194475a0811949ba41a347 --region us-east-1 --role-arn arn:aws:iam::919623961046:role/IacStack-ClusterAdminRole047D4FCA-8DsT8OAJn7kQ",
+    "CalcClusterConfigCommandADA5540E": "aws eks update-kubeconfig --name CalcClusterD878F229-a95ca52956194475a0811949ba41a347 --region us-east-1 --role-arn arn:aws:iam::919623961046:role/IacStack-ClusterAdminRole047D4FCA-8DsT8OAJn7kQ",
+    "SwaggerUrl": "http://ac1870e1fade848759a1a5789bd0d507-905699022.us-east-1.elb.amazonaws.com/api"
+  }
+}
